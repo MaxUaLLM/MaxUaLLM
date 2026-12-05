@@ -13,6 +13,7 @@
 ### ⚡ recently merged
 
 <!--RECENT_PRS:start-->
+- _first ones are in review_ ⏳
 <!--RECENT_PRS:end-->
 
 <picture>
