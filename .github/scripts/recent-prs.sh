@@ -12,10 +12,10 @@ list="$(gh api -X GET search/issues \
   --jq '.items[]
         | (.repository_url | sub("^https://api.github.com/repos/"; "")) as $repo
         | (.title | gsub("[\\[\\]<>|]"; "")) as $title
-        | "- [\($repo)#\(.number)](\(.html_url)): \($title)"')"
+        | "- [`\($repo)#\(.number)`](\(.html_url)) \($title)"')"
 
 if [ -z "$list" ]; then
-  list="- _first ones are in review_ ⏳"
+  list="nothing merged yet, the first patches are in review."
 fi
 
 LIST="$list" python3 - <<'PY'
