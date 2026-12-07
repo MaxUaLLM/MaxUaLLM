@@ -6,7 +6,7 @@
 ### merged upstream
 
 <!--RECENT_PRS:start-->
-nothing merged yet, the first patches are in review.
+- [`l0o0/translators_CN#1025`](https://github.com/l0o0/translators_CN/pull/1025) fix: restore deleted.txt so the lint step runs again
 <!--RECENT_PRS:end-->
 
 <picture>
