@@ -6,6 +6,7 @@
 ### merged upstream
 
 <!--RECENT_PRS:start-->
+- [`nikolaydubina/go-recipes#326`](https://github.com/nikolaydubina/go-recipes/pull/326) fix: update broken links
 - [`l0o0/translators_CN#1025`](https://github.com/l0o0/translators_CN/pull/1025) fix: restore deleted.txt so the lint step runs again
 <!--RECENT_PRS:end-->
 
