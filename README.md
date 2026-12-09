@@ -5,16 +5,31 @@
 
 ### merged upstream
 
+**biggest projects**
+
+<!--POPULAR_PRS:start-->
+- [`ReactiveX/RxJava#8530`](https://github.com/ReactiveX/RxJava/pull/8530) 4.x: Add Streamable doOnTerminate operator (48.1k ★)
+- [`compiler-explorer/compiler-explorer#9972`](https://github.com/compiler-explorer/compiler-explorer/pull/9972) Add plf::hive to the C++ libraries (19.2k ★)
+- [`nikolaydubina/go-recipes#326`](https://github.com/nikolaydubina/go-recipes/pull/326) fix: update broken links (4.8k ★)
+<!--POPULAR_PRS:end-->
+
+**most interesting**
+
+<!--FEATURED_PRS:start-->
+- [`ReactiveX/RxJava#8498`](https://github.com/ReactiveX/RxJava/pull/8498) Add Streamable doFinally operator<br><sub>a cleanup hook for RxJava 4's async pull streams that runs once, whether the stream completes, fails or is stopped early</sub>
+- [`repowise-dev/repowise#7135`](https://github.com/repowise-dev/repowise/pull/7135) link a hyphenated Cargo crate from its underscored import name<br><sub>`use async_trait` now resolves to the `async-trait` crate, and a PyPI package with the same import name still wins</sub>
+- [`open-telemetry/otel-arrow#5048`](https://github.com/open-telemetry/otel-arrow/pull/5048) use safe slicing in protobuf reader read_bytes<br><sub>replaced an `unsafe` unchecked slice in a Rust protobuf reader with a checked split, same behavior on truncated input</sub>
+<!--FEATURED_PRS:end-->
+
+**latest**
+
 <!--RECENT_PRS:start-->
-- [`open-telemetry/otel-arrow#5048`](https://github.com/open-telemetry/otel-arrow/pull/5048) chore(recordset-kql): use safe slicing in protobuf reader read_bytes
-- [`compiler-explorer/compiler-explorer#9972`](https://github.com/compiler-explorer/compiler-explorer/pull/9972) Add plf::hive to the C++ libraries
 - [`compiler-explorer/infra#2762`](https://github.com/compiler-explorer/infra/pull/2762) Add plf_hive as a nightly C++ library
 - [`gemrb/gemrb#2660`](https://github.com/gemrb/gemrb/pull/2660) Actor: silenced creatures don't give verbal feedback
-- [`nikolaydubina/go-recipes#326`](https://github.com/nikolaydubina/go-recipes/pull/326) fix: update broken links
 - [`l0o0/translators_CN#1025`](https://github.com/l0o0/translators_CN/pull/1025) fix: restore deleted.txt so the lint step runs again
 <!--RECENT_PRS:end-->
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MaxUaLLM/MaxUaLLM/output/snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/MaxUaLLM/MaxUaLLM/output/snake.svg" width="100%" alt="contribution graph being eaten by a snake" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/upstream-dark.svg" />
+  <img src="assets/upstream-light.svg" width="100%" alt="git diff --stat of the repositories my pull requests were merged into" />
 </picture>

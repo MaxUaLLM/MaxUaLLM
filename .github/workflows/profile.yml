@@ -1,15 +1,21 @@
-name: recent merged PRs
+name: profile
 
 on:
   schedule:
     - cron: "0 */6 * * *"
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - README.md
+      - .github/scripts/profile.py
+      - tools/neon-ascii.css
 
 permissions:
   contents: write
 
 concurrency:
-  group: recent-prs
+  group: profile
   cancel-in-progress: true
 
 jobs:
@@ -18,19 +24,20 @@ jobs:
     steps:
       - uses: actions/checkout@v7.0.1
 
-      - name: Update README
+      - name: Update PR lists and diffstat
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           OWNER: ${{ github.repository_owner }}
-        run: bash .github/scripts/recent-prs.sh
+        run: python3 .github/scripts/profile.py
 
       - name: Commit if changed
         run: |
-          if git diff --quiet README.md; then
+          git add README.md assets
+          if git diff --cached --quiet; then
             echo "No changes."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -am "update recently merged PRs"
+          git commit -m "update merged PRs"
           git push
