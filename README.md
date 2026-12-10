@@ -10,7 +10,7 @@
 <!--POPULAR_PRS:start-->
 - [`ReactiveX/RxJava#8530`](https://github.com/ReactiveX/RxJava/pull/8530) 4.x: Add Streamable doOnTerminate operator (48.1k ★)
 - [`compiler-explorer/compiler-explorer#9972`](https://github.com/compiler-explorer/compiler-explorer/pull/9972) Add plf::hive to the C++ libraries (19.2k ★)
-- [`nikolaydubina/go-recipes#326`](https://github.com/nikolaydubina/go-recipes/pull/326) fix: update broken links (4.8k ★)
+- [`emqx/emqx#20424`](https://github.com/emqx/emqx/pull/20424) fix(rules): check the query parameters of GET /rules against the schema (17.0k ★)
 <!--POPULAR_PRS:end-->
 
 **most interesting**
@@ -26,7 +26,7 @@
 <!--RECENT_PRS:start-->
 - [`compiler-explorer/infra#2762`](https://github.com/compiler-explorer/infra/pull/2762) Add plf_hive as a nightly C++ library
 - [`gemrb/gemrb#2660`](https://github.com/gemrb/gemrb/pull/2660) Actor: silenced creatures don't give verbal feedback
-- [`l0o0/translators_CN#1025`](https://github.com/l0o0/translators_CN/pull/1025) fix: restore deleted.txt so the lint step runs again
+- [`nikolaydubina/go-recipes#326`](https://github.com/nikolaydubina/go-recipes/pull/326) fix: update broken links
 <!--RECENT_PRS:end-->
 
 <picture>
