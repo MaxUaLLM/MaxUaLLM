@@ -10,7 +10,7 @@ text{font:400 15px 'Neon',ui-monospace,monospace;white-space:pre}
 <text x="28" y="147"><tspan fill="#1f2328">nikolaydubina/go-recipes           </tspan><tspan fill="#656d76"> | 1 </tspan></text><text x="400.0" y="147" fill="#1a7f37">+++++++++++++++++++++</text><text x="812" y="147" fill="#656d76" text-anchor="end">4.8k</text>
 <text x="28" y="173"><tspan fill="#1f2328">l0o0/translators_CN                </tspan><tspan fill="#656d76"> | 1 </tspan></text><text x="400.0" y="173" fill="#1a7f37">+++++++++++++++++++++</text><text x="812" y="173" fill="#656d76" text-anchor="end">4.8k</text>
 <text x="28" y="199"><tspan fill="#1f2328">gemrb/gemrb                        </tspan><tspan fill="#656d76"> | 1 </tspan></text><text x="400.0" y="199" fill="#1a7f37">++++++++++++++</text><text x="812" y="199" fill="#656d76" text-anchor="end">1.3k</text>
-<text x="28" y="225"><tspan fill="#1f2328">open-telemetry/otel-arrow          </tspan><tspan fill="#656d76"> | 1 </tspan></text><text x="400.0" y="225" fill="#1a7f37">+++++++++</text><text x="812" y="225" fill="#656d76" text-anchor="end">480</text>
+<text x="28" y="225"><tspan fill="#1f2328">open-telemetry/otel-arrow          </tspan><tspan fill="#656d76"> | 1 </tspan></text><text x="400.0" y="225" fill="#1a7f37">+++++++++</text><text x="812" y="225" fill="#656d76" text-anchor="end">481</text>
 <text x="28" y="251"><tspan fill="#1f2328">compiler-explorer/infra            </tspan><tspan fill="#656d76"> | 1 </tspan></text><text x="400.0" y="251" fill="#1a7f37">++++++++</text><text x="812" y="251" fill="#656d76" text-anchor="end">437</text>
 <text x="28" y="283" fill="#656d76"> 9 repositories changed, 10 pull requests merged, <tspan fill="#116329">104.7k stars(+)</tspan></text>
 </svg>
