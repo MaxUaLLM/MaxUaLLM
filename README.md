@@ -24,9 +24,9 @@
 **latest**
 
 <!--RECENT_PRS:start-->
+- [`johnkerl/miller#2393`](https://github.com/johnkerl/miller/pull/2393) Return an error from strpntime and gmt2nsec outside the int64 nanosecond range
 - [`compiler-explorer/infra#2762`](https://github.com/compiler-explorer/infra/pull/2762) Add plf_hive as a nightly C++ library
 - [`gemrb/gemrb#2660`](https://github.com/gemrb/gemrb/pull/2660) Actor: silenced creatures don't give verbal feedback
-- [`nikolaydubina/go-recipes#326`](https://github.com/nikolaydubina/go-recipes/pull/326) fix: update broken links
 <!--RECENT_PRS:end-->
 
 <picture>
