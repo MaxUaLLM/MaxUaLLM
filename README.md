@@ -9,8 +9,8 @@
 
 <!--POPULAR_PRS:start-->
 - [`ReactiveX/RxJava#8530`](https://github.com/ReactiveX/RxJava/pull/8530) 4.x: Add Streamable doOnTerminate operator (48.1k ★)
+- [`renovatebot/renovate#48731`](https://github.com/renovatebot/renovate/pull/48731) fix(manager/gradle): resolve interpolated plugin ID in id "..." version "..." form (23.5k ★)
 - [`compiler-explorer/compiler-explorer#9972`](https://github.com/compiler-explorer/compiler-explorer/pull/9972) Add plf::hive to the C++ libraries (19.2k ★)
-- [`emqx/emqx#20424`](https://github.com/emqx/emqx/pull/20424) fix(rules): check the query parameters of GET /rules against the schema (17.0k ★)
 <!--POPULAR_PRS:end-->
 
 **most interesting**
@@ -24,9 +24,9 @@
 **latest**
 
 <!--RECENT_PRS:start-->
+- [`emqx/emqx#20472`](https://github.com/emqx/emqx/pull/20472) fix(tls): make server_name_indication = disable turn SNI off
 - [`johnkerl/miller#2393`](https://github.com/johnkerl/miller/pull/2393) Return an error from strpntime and gmt2nsec outside the int64 nanosecond range
-- [`compiler-explorer/infra#2762`](https://github.com/compiler-explorer/infra/pull/2762) Add plf_hive as a nightly C++ library
-- [`gemrb/gemrb#2660`](https://github.com/gemrb/gemrb/pull/2660) Actor: silenced creatures don't give verbal feedback
+- [`emqx/emqx#20424`](https://github.com/emqx/emqx/pull/20424) fix(rules): check the query parameters of GET /rules against the schema
 <!--RECENT_PRS:end-->
 
 <picture>
