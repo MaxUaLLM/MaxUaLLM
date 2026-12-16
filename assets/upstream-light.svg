@@ -12,7 +12,7 @@ text{font:400 15px 'Neon',ui-monospace,monospace;white-space:pre}
 <text x="28" y="199"><tspan fill="#1f2328">nikolaydubina/go-recipes           </tspan><tspan fill="#656d76"> | 1 </tspan></text><text x="400.0" y="199" fill="#1a7f37">+++++++++++++++++++++</text><text x="812" y="199" fill="#656d76" text-anchor="end">4.8k</text>
 <text x="28" y="225"><tspan fill="#1f2328">l0o0/translators_CN                </tspan><tspan fill="#656d76"> | 1 </tspan></text><text x="400.0" y="225" fill="#1a7f37">+++++++++++++++++++++</text><text x="812" y="225" fill="#656d76" text-anchor="end">4.8k</text>
 <text x="28" y="251"><tspan fill="#1f2328">gemrb/gemrb                        </tspan><tspan fill="#656d76"> | 1 </tspan></text><text x="400.0" y="251" fill="#1a7f37">++++++++++++++</text><text x="812" y="251" fill="#656d76" text-anchor="end">1.3k</text>
-<text x="28" y="277"><tspan fill="#1f2328">open-telemetry/otel-arrow          </tspan><tspan fill="#656d76"> | 1 </tspan></text><text x="400.0" y="277" fill="#1a7f37">+++++++++</text><text x="812" y="277" fill="#656d76" text-anchor="end">482</text>
+<text x="28" y="277"><tspan fill="#1f2328">open-telemetry/otel-arrow          </tspan><tspan fill="#656d76"> | 1 </tspan></text><text x="400.0" y="277" fill="#1a7f37">+++++++++</text><text x="812" y="277" fill="#656d76" text-anchor="end">483</text>
 <text x="28" y="303" fill="#656d76">… and 1 more</text>
 <text x="28" y="335" fill="#656d76"> 11 repositories changed, 13 pull requests merged, <tspan fill="#116329">138.4k stars(+)</tspan></text>
 </svg>
