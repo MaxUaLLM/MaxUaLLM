@@ -9,7 +9,7 @@
 
 <!--POPULAR_PRS:start-->
 - [`ReactiveX/RxJava#8530`](https://github.com/ReactiveX/RxJava/pull/8530) 4.x: Add Streamable doOnTerminate operator (48.1k ★)
-- [`renovatebot/renovate#48731`](https://github.com/renovatebot/renovate/pull/48731) fix(manager/gradle): resolve interpolated plugin ID in id "..." version "..." form (23.5k ★)
+- [`renovatebot/renovate#48731`](https://github.com/renovatebot/renovate/pull/48731) fix(manager/gradle): resolve interpolated plugin ID in id "..." version "..." form (23.6k ★)
 - [`compiler-explorer/compiler-explorer#9972`](https://github.com/compiler-explorer/compiler-explorer/pull/9972) Add plf::hive to the C++ libraries (19.2k ★)
 <!--POPULAR_PRS:end-->
 
