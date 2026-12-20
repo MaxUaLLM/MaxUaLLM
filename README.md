@@ -24,9 +24,9 @@
 **latest**
 
 <!--RECENT_PRS:start-->
+- [`apache/druid#21230`](https://github.com/apache/druid/pull/21230) feat: Suggest similar function names when a SQL function is unknown
 - [`open-telemetry/otel-arrow#5119`](https://github.com/open-telemetry/otel-arrow/pull/5119) fix(engine): install mimalloc on every platform and report the active allocator
 - [`emqx/emqx#20472`](https://github.com/emqx/emqx/pull/20472) fix(tls): make server_name_indication = disable turn SNI off
-- [`johnkerl/miller#2393`](https://github.com/johnkerl/miller/pull/2393) Return an error from strpntime and gmt2nsec outside the int64 nanosecond range
 <!--RECENT_PRS:end-->
 
 <picture>
