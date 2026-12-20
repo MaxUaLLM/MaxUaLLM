@@ -10,7 +10,7 @@
 <!--POPULAR_PRS:start-->
 - [`ReactiveX/RxJava#8530`](https://github.com/ReactiveX/RxJava/pull/8530) 4.x: Add Streamable doOnTerminate operator (48.1k ★)
 - [`renovatebot/renovate#48731`](https://github.com/renovatebot/renovate/pull/48731) fix(manager/gradle): resolve interpolated plugin ID in id "..." version "..." form (23.6k ★)
-- [`compiler-explorer/compiler-explorer#9972`](https://github.com/compiler-explorer/compiler-explorer/pull/9972) Add plf::hive to the C++ libraries (19.2k ★)
+- [`grpc-ecosystem/grpc-gateway#7871`](https://github.com/grpc-ecosystem/grpc-gateway/pull/7871) fix(openapiv3): share one path item between templates that differ only in parameter names (20.0k ★)
 <!--POPULAR_PRS:end-->
 
 **most interesting**
