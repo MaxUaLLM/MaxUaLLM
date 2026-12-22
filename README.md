@@ -9,8 +9,8 @@
 
 <!--POPULAR_PRS:start-->
 - [`ReactiveX/RxJava#8530`](https://github.com/ReactiveX/RxJava/pull/8530) 4.x: Add Streamable doOnTerminate operator (48.1k ★)
+- [`psf/black#5916`](https://github.com/psf/black/pull/5916) Fix comparison operands with a comment before the closing paren (42.3k ★)
 - [`renovatebot/renovate#48731`](https://github.com/renovatebot/renovate/pull/48731) fix(manager/gradle): resolve interpolated plugin ID in id "..." version "..." form (23.6k ★)
-- [`grpc-ecosystem/grpc-gateway#7871`](https://github.com/grpc-ecosystem/grpc-gateway/pull/7871) fix(openapiv3): share one path item between templates that differ only in parameter names (20.0k ★)
 <!--POPULAR_PRS:end-->
 
 **most interesting**
@@ -24,9 +24,9 @@
 **latest**
 
 <!--RECENT_PRS:start-->
+- [`C4illin/ConvertX#740`](https://github.com/C4illin/ConvertX/pull/740) feat: add ONLYOFFICE converter for office documents
+- [`gopasspw/gopass#3831`](https://github.com/gopasspw/gopass/pull/3831) test: check interoperability with pass
 - [`compiler-explorer/asm-parser#64`](https://github.com/compiler-explorer/asm-parser/pull/64) Don't hide AVR interrupt handlers in binary mode
-- [`apache/druid#21230`](https://github.com/apache/druid/pull/21230) feat: Suggest similar function names when a SQL function is unknown
-- [`open-telemetry/otel-arrow#5119`](https://github.com/open-telemetry/otel-arrow/pull/5119) fix(engine): install mimalloc on every platform and report the active allocator
 <!--RECENT_PRS:end-->
 
 <picture>
