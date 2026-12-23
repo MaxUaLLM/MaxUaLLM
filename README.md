@@ -8,9 +8,9 @@
 **biggest projects**
 
 <!--POPULAR_PRS:start-->
+- [`thedotmack/claude-mem#7711`](https://github.com/thedotmack/claude-mem/pull/7711) fix(codex): write settings into dotted and inline tables instead of redefining them (123.9k ★)
 - [`ReactiveX/RxJava#8530`](https://github.com/ReactiveX/RxJava/pull/8530) 4.x: Add Streamable doOnTerminate operator (48.1k ★)
 - [`psf/black#5916`](https://github.com/psf/black/pull/5916) Fix comparison operands with a comment before the closing paren (42.3k ★)
-- [`renovatebot/renovate#48731`](https://github.com/renovatebot/renovate/pull/48731) fix(manager/gradle): resolve interpolated plugin ID in id "..." version "..." form (23.6k ★)
 <!--POPULAR_PRS:end-->
 
 **most interesting**
@@ -24,9 +24,9 @@
 **latest**
 
 <!--RECENT_PRS:start-->
+- [`thedotmack/claude-mem#7710`](https://github.com/thedotmack/claude-mem/pull/7710) fix(codex): keep unrelated tables when removing the stale mcp-search server
 - [`C4illin/ConvertX#740`](https://github.com/C4illin/ConvertX/pull/740) feat: add ONLYOFFICE converter for office documents
 - [`gopasspw/gopass#3831`](https://github.com/gopasspw/gopass/pull/3831) test: check interoperability with pass
-- [`compiler-explorer/asm-parser#64`](https://github.com/compiler-explorer/asm-parser/pull/64) Don't hide AVR interrupt handlers in binary mode
 <!--RECENT_PRS:end-->
 
 <picture>
