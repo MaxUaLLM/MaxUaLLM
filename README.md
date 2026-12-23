@@ -8,9 +8,9 @@
 **biggest projects**
 
 <!--POPULAR_PRS:start-->
+- [`harry0703/MoneyPrinterTurbo#1955`](https://github.com/harry0703/MoneyPrinterTurbo/pull/1955) fix(subtitle): keep an initial at the start of a line with the name after it (150.5k ★)
 - [`thedotmack/claude-mem#7711`](https://github.com/thedotmack/claude-mem/pull/7711) fix(codex): write settings into dotted and inline tables instead of redefining them (123.9k ★)
 - [`ReactiveX/RxJava#8530`](https://github.com/ReactiveX/RxJava/pull/8530) 4.x: Add Streamable doOnTerminate operator (48.1k ★)
-- [`psf/black#5916`](https://github.com/psf/black/pull/5916) Fix comparison operands with a comment before the closing paren (42.3k ★)
 <!--POPULAR_PRS:end-->
 
 **most interesting**
