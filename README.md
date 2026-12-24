@@ -24,9 +24,9 @@
 **latest**
 
 <!--RECENT_PRS:start-->
+- [`danielmiessler/Fabric#2457`](https://github.com/danielmiessler/Fabric/pull/2457) fix(youtube): decode character references in transcripts
 - [`tiann/iDroid#4663`](https://github.com/tiann/iDroid/pull/4663) fwprep: extract Mac apps with files compressed by HFS+
 - [`danielmiessler/Fabric#2450`](https://github.com/danielmiessler/Fabric/pull/2450) fix(youtube): do not report a rate limit when the title or ID contains 429
-- [`kovidgoyal/kitty#11225`](https://github.com/kovidgoyal/kitty/pull/11225) choose-files kitten: Fix some .gitignore patterns not matching like git
 <!--RECENT_PRS:end-->
 
 <picture>
