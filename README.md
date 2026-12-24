@@ -8,7 +8,7 @@
 **biggest projects**
 
 <!--POPULAR_PRS:start-->
-- [`harry0703/MoneyPrinterTurbo#1955`](https://github.com/harry0703/MoneyPrinterTurbo/pull/1955) fix(subtitle): keep an initial at the start of a line with the name after it (150.5k ★)
+- [`harry0703/MoneyPrinterTurbo#1955`](https://github.com/harry0703/MoneyPrinterTurbo/pull/1955) fix(subtitle): keep an initial at the start of a line with the name after it (150.6k ★)
 - [`thedotmack/claude-mem#7711`](https://github.com/thedotmack/claude-mem/pull/7711) fix(codex): write settings into dotted and inline tables instead of redefining them (124.0k ★)
 - [`ReactiveX/RxJava#8530`](https://github.com/ReactiveX/RxJava/pull/8530) 4.x: Add Streamable doOnTerminate operator (48.1k ★)
 <!--POPULAR_PRS:end-->
@@ -24,9 +24,9 @@
 **latest**
 
 <!--RECENT_PRS:start-->
-- [`thedotmack/claude-mem#7710`](https://github.com/thedotmack/claude-mem/pull/7710) fix(codex): keep unrelated tables when removing the stale mcp-search server
-- [`C4illin/ConvertX#740`](https://github.com/C4illin/ConvertX/pull/740) feat: add ONLYOFFICE converter for office documents
-- [`gopasspw/gopass#3831`](https://github.com/gopasspw/gopass/pull/3831) test: check interoperability with pass
+- [`tiann/iDroid#4663`](https://github.com/tiann/iDroid/pull/4663) fwprep: extract Mac apps with files compressed by HFS+
+- [`danielmiessler/Fabric#2450`](https://github.com/danielmiessler/Fabric/pull/2450) fix(youtube): do not report a rate limit when the title or ID contains 429
+- [`kovidgoyal/kitty#11225`](https://github.com/kovidgoyal/kitty/pull/11225) choose-files kitten: Fix some .gitignore patterns not matching like git
 <!--RECENT_PRS:end-->
 
 <picture>
