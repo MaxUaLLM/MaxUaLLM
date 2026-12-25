@@ -8,7 +8,7 @@
 **biggest projects**
 
 <!--POPULAR_PRS:start-->
-- [`harry0703/MoneyPrinterTurbo#1955`](https://github.com/harry0703/MoneyPrinterTurbo/pull/1955) fix(subtitle): keep an initial at the start of a line with the name after it (150.7k ★)
+- [`harry0703/MoneyPrinterTurbo#1955`](https://github.com/harry0703/MoneyPrinterTurbo/pull/1955) fix(subtitle): keep an initial at the start of a line with the name after it (150.8k ★)
 - [`thedotmack/claude-mem#7711`](https://github.com/thedotmack/claude-mem/pull/7711) fix(codex): write settings into dotted and inline tables instead of redefining them (124.1k ★)
 - [`go-gitea/gitea#41139`](https://github.com/go-gitea/gitea/pull/41139) fix(packages): accept every epoch and list nested dotfiles in the Arch registry (59.8k ★)
 <!--POPULAR_PRS:end-->
