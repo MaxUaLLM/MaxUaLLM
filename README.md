@@ -24,9 +24,9 @@
 **latest**
 
 <!--RECENT_PRS:start-->
+- [`koreader/koreader#16624`](https://github.com/koreader/koreader/pull/16624) Statistics, VocabBuilder: checkpoint the WAL after merging too
 - [`BabylonJS/Babylon.js#19483`](https://github.com/BabylonJS/Babylon.js/pull/19483) Load OBJ faces and lines that use relative indices
 - [`danielmiessler/Fabric#2457`](https://github.com/danielmiessler/Fabric/pull/2457) fix(youtube): decode character references in transcripts
-- [`tiann/iDroid#4663`](https://github.com/tiann/iDroid/pull/4663) fwprep: extract Mac apps with files compressed by HFS+
 <!--RECENT_PRS:end-->
 
 <picture>
