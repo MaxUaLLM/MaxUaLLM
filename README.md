@@ -8,7 +8,7 @@
 **biggest projects**
 
 <!--POPULAR_PRS:start-->
-- [`harry0703/MoneyPrinterTurbo#1955`](https://github.com/harry0703/MoneyPrinterTurbo/pull/1955) fix(subtitle): keep an initial at the start of a line with the name after it (151.0k ★)
+- [`harry0703/MoneyPrinterTurbo#1955`](https://github.com/harry0703/MoneyPrinterTurbo/pull/1955) fix(subtitle): keep an initial at the start of a line with the name after it (151.1k ★)
 - [`thedotmack/claude-mem#7711`](https://github.com/thedotmack/claude-mem/pull/7711) fix(codex): write settings into dotted and inline tables instead of redefining them (124.3k ★)
 - [`go-gitea/gitea#41139`](https://github.com/go-gitea/gitea/pull/41139) fix(packages): accept every epoch and list nested dotfiles in the Arch registry (59.9k ★)
 <!--POPULAR_PRS:end-->
@@ -24,9 +24,9 @@
 **latest**
 
 <!--RECENT_PRS:start-->
+- [`OpenRCT2/OpenRCT2#27634`](https://github.com/OpenRCT2/OpenRCT2/pull/27634) Fix #27402: Crash when resizing the map window in some languages
+- [`caronc/apprise#2073`](https://github.com/caronc/apprise/pull/2073) Report messages that seven, PushDeer and PushMe refuse with HTTP 200
 - [`GopeedLab/gopeed#1870`](https://github.com/GopeedLab/gopeed/pull/1870) fix(hls): resolve segment names that contain a colon
-- [`tangency-labs/solidcraft#41947`](https://github.com/tangency-labs/solidcraft/pull/41947) STL import: an ASCII file whose lines end in a carriage return alone is read
-- [`koreader/koreader#16624`](https://github.com/koreader/koreader/pull/16624) Statistics, VocabBuilder: checkpoint the WAL after merging too
 <!--RECENT_PRS:end-->
 
 <picture>
