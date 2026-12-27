@@ -24,9 +24,9 @@
 **latest**
 
 <!--RECENT_PRS:start-->
+- [`GopeedLab/gopeed#1870`](https://github.com/GopeedLab/gopeed/pull/1870) fix(hls): resolve segment names that contain a colon
+- [`tangency-labs/solidcraft#41947`](https://github.com/tangency-labs/solidcraft/pull/41947) STL import: an ASCII file whose lines end in a carriage return alone is read
 - [`koreader/koreader#16624`](https://github.com/koreader/koreader/pull/16624) Statistics, VocabBuilder: checkpoint the WAL after merging too
-- [`BabylonJS/Babylon.js#19483`](https://github.com/BabylonJS/Babylon.js/pull/19483) Load OBJ faces and lines that use relative indices
-- [`danielmiessler/Fabric#2457`](https://github.com/danielmiessler/Fabric/pull/2457) fix(youtube): decode character references in transcripts
 <!--RECENT_PRS:end-->
 
 <picture>
