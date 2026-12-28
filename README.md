@@ -10,7 +10,7 @@
 <!--POPULAR_PRS:start-->
 - [`harry0703/MoneyPrinterTurbo#1955`](https://github.com/harry0703/MoneyPrinterTurbo/pull/1955) fix(subtitle): keep an initial at the start of a line with the name after it (151.1k ★)
 - [`thedotmack/claude-mem#7711`](https://github.com/thedotmack/claude-mem/pull/7711) fix(codex): write settings into dotted and inline tables instead of redefining them (124.4k ★)
-- [`go-gitea/gitea#41139`](https://github.com/go-gitea/gitea/pull/41139) fix(packages): accept every epoch and list nested dotfiles in the Arch registry (59.9k ★)
+- [`storytold/photocraft#32525`](https://github.com/storytold/photocraft/pull/32525) SVG: linear gradients that repeat or cover part of a shape open as drawn (#31738) (86.5k ★)
 <!--POPULAR_PRS:end-->
 
 **most interesting**
@@ -24,9 +24,9 @@
 **latest**
 
 <!--RECENT_PRS:start-->
+- [`freeCodeCamp/devdocs#2842`](https://github.com/freeCodeCamp/devdocs/pull/2842) Fix the links inside the HAProxy documentation
 - [`JustVugg/colibri#3602`](https://github.com/JustVugg/colibri/pull/3602) cluster: forget the cached expert before loading another one over it
 - [`OpenRCT2/OpenRCT2#27634`](https://github.com/OpenRCT2/OpenRCT2/pull/27634) Fix #27402: Crash when resizing the map window in some languages
-- [`caronc/apprise#2073`](https://github.com/caronc/apprise/pull/2073) Report messages that seven, PushDeer and PushMe refuse with HTTP 200
 <!--RECENT_PRS:end-->
 
 <picture>
