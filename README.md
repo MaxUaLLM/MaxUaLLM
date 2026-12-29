@@ -10,7 +10,7 @@
 <!--POPULAR_PRS:start-->
 - [`ohmyzsh/ohmyzsh#14394`](https://github.com/ohmyzsh/ohmyzsh/pull/14394) fix(tmux): attach to the exact session when autonaming (191.8k ★)
 - [`harry0703/MoneyPrinterTurbo#1955`](https://github.com/harry0703/MoneyPrinterTurbo/pull/1955) fix(subtitle): keep an initial at the start of a line with the name after it (151.3k ★)
-- [`thedotmack/claude-mem#7711`](https://github.com/thedotmack/claude-mem/pull/7711) fix(codex): write settings into dotted and inline tables instead of redefining them (124.5k ★)
+- [`thedotmack/claude-mem#7711`](https://github.com/thedotmack/claude-mem/pull/7711) fix(codex): write settings into dotted and inline tables instead of redefining them (124.6k ★)
 <!--POPULAR_PRS:end-->
 
 **most interesting**
@@ -24,9 +24,9 @@
 **latest**
 
 <!--RECENT_PRS:start-->
-- [`allinurl/goaccess#3026`](https://github.com/allinurl/goaccess/pull/3026) Match excluded IPv6 addresses regardless of their spelling
-- [`radareorg/radare2#28062`](https://github.com/radareorg/radare2/pull/28062) Fix wrong thumb cmp/stm and arm msr encodings ##asm
-- [`infiniflow/ragflow#24146`](https://github.com/infiniflow/ragflow/pull/24146) fix(parser): read email attachments marked inline or with a malformed name
+- [`apache/superset#48935`](https://github.com/apache/superset/pull/48935) fix(excel): keep the text of a date format in Excel exports
+- [`MHSanaei/3x-ui#7896`](https://github.com/MHSanaei/3x-ui/pull/7896) fix(link): import WireGuard links with unescaped keys
+- [`zxing/zxing#2242`](https://github.com/zxing/zxing/pull/2242) Leave UPC-E barcodes the quiet zone their readers need
 <!--RECENT_PRS:end-->
 
 <picture>
