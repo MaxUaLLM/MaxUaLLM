@@ -8,9 +8,9 @@
 **biggest projects**
 
 <!--POPULAR_PRS:start-->
-- [`harry0703/MoneyPrinterTurbo#1955`](https://github.com/harry0703/MoneyPrinterTurbo/pull/1955) fix(subtitle): keep an initial at the start of a line with the name after it (151.2k ★)
+- [`ohmyzsh/ohmyzsh#14394`](https://github.com/ohmyzsh/ohmyzsh/pull/14394) fix(tmux): attach to the exact session when autonaming (191.8k ★)
+- [`harry0703/MoneyPrinterTurbo#1955`](https://github.com/harry0703/MoneyPrinterTurbo/pull/1955) fix(subtitle): keep an initial at the start of a line with the name after it (151.3k ★)
 - [`thedotmack/claude-mem#7711`](https://github.com/thedotmack/claude-mem/pull/7711) fix(codex): write settings into dotted and inline tables instead of redefining them (124.5k ★)
-- [`storytold/photocraft#32525`](https://github.com/storytold/photocraft/pull/32525) SVG: linear gradients that repeat or cover part of a shape open as drawn (#31738) (86.6k ★)
 <!--POPULAR_PRS:end-->
 
 **most interesting**
@@ -24,9 +24,9 @@
 **latest**
 
 <!--RECENT_PRS:start-->
-- [`ImageMagick/ImageMagick#9330`](https://github.com/ImageMagick/ImageMagick/pull/9330) Read the alpha channel of AAI images
-- [`SubtitleEdit/subtitleedit#18161`](https://github.com/SubtitleEdit/subtitleedit/pull/18161) Open RTF subtitles that contain emoji
-- [`gelenmedya/rustyfiles#7090`](https://github.com/gelenmedya/rustyfiles/pull/7090) Files with holes in a pax tar come out whole
+- [`allinurl/goaccess#3026`](https://github.com/allinurl/goaccess/pull/3026) Match excluded IPv6 addresses regardless of their spelling
+- [`radareorg/radare2#28062`](https://github.com/radareorg/radare2/pull/28062) Fix wrong thumb cmp/stm and arm msr encodings ##asm
+- [`infiniflow/ragflow#24146`](https://github.com/infiniflow/ragflow/pull/24146) fix(parser): read email attachments marked inline or with a malformed name
 <!--RECENT_PRS:end-->
 
 <picture>
