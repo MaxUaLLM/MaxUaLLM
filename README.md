@@ -8,9 +8,9 @@
 **biggest projects**
 
 <!--POPULAR_PRS:start-->
-- [`harry0703/MoneyPrinterTurbo#1955`](https://github.com/harry0703/MoneyPrinterTurbo/pull/1955) fix(subtitle): keep an initial at the start of a line with the name after it (151.1k ★)
-- [`thedotmack/claude-mem#7711`](https://github.com/thedotmack/claude-mem/pull/7711) fix(codex): write settings into dotted and inline tables instead of redefining them (124.4k ★)
-- [`storytold/photocraft#32525`](https://github.com/storytold/photocraft/pull/32525) SVG: linear gradients that repeat or cover part of a shape open as drawn (#31738) (86.5k ★)
+- [`harry0703/MoneyPrinterTurbo#1955`](https://github.com/harry0703/MoneyPrinterTurbo/pull/1955) fix(subtitle): keep an initial at the start of a line with the name after it (151.2k ★)
+- [`thedotmack/claude-mem#7711`](https://github.com/thedotmack/claude-mem/pull/7711) fix(codex): write settings into dotted and inline tables instead of redefining them (124.5k ★)
+- [`storytold/photocraft#32525`](https://github.com/storytold/photocraft/pull/32525) SVG: linear gradients that repeat or cover part of a shape open as drawn (#31738) (86.6k ★)
 <!--POPULAR_PRS:end-->
 
 **most interesting**
@@ -24,9 +24,9 @@
 **latest**
 
 <!--RECENT_PRS:start-->
-- [`freeCodeCamp/devdocs#2842`](https://github.com/freeCodeCamp/devdocs/pull/2842) Fix the links inside the HAProxy documentation
-- [`JustVugg/colibri#3602`](https://github.com/JustVugg/colibri/pull/3602) cluster: forget the cached expert before loading another one over it
-- [`OpenRCT2/OpenRCT2#27634`](https://github.com/OpenRCT2/OpenRCT2/pull/27634) Fix #27402: Crash when resizing the map window in some languages
+- [`ImageMagick/ImageMagick#9330`](https://github.com/ImageMagick/ImageMagick/pull/9330) Read the alpha channel of AAI images
+- [`SubtitleEdit/subtitleedit#18161`](https://github.com/SubtitleEdit/subtitleedit/pull/18161) Open RTF subtitles that contain emoji
+- [`gelenmedya/rustyfiles#7090`](https://github.com/gelenmedya/rustyfiles/pull/7090) Files with holes in a pax tar come out whole
 <!--RECENT_PRS:end-->
 
 <picture>
