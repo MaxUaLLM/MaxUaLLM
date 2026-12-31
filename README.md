@@ -24,9 +24,9 @@
 **latest**
 
 <!--RECENT_PRS:start-->
+- [`DeusData/codebase-memory-mcp#3629`](https://github.com/DeusData/codebase-memory-mcp/pull/3629) fix(discover): match POSIX classes and a leading  in ignore rules
 - [`sqlitebrowser/sqlitebrowser#4317`](https://github.com/sqlitebrowser/sqlitebrowser/pull/4317) parser: Support JSON operators, replace() and lowercase GENERATED ALWAYS
 - [`apache/superset#48935`](https://github.com/apache/superset/pull/48935) fix(excel): keep the text of a date format in Excel exports
-- [`MHSanaei/3x-ui#7896`](https://github.com/MHSanaei/3x-ui/pull/7896) fix(link): import WireGuard links with unescaped keys
 <!--RECENT_PRS:end-->
 
 <picture>
