@@ -10,7 +10,7 @@
 <!--POPULAR_PRS:start-->
 - [`microsoft/vscode#354775`](https://github.com/microsoft/vscode/pull/354775) Show icon syntax in file names as text in Quick Open (195.0k ★)
 - [`ohmyzsh/ohmyzsh#14394`](https://github.com/ohmyzsh/ohmyzsh/pull/14394) fix(tmux): attach to the exact session when autonaming (191.9k ★)
-- [`harry0703/MoneyPrinterTurbo#1955`](https://github.com/harry0703/MoneyPrinterTurbo/pull/1955) fix(subtitle): keep an initial at the start of a line with the name after it (151.7k ★)
+- [`harry0703/MoneyPrinterTurbo#1955`](https://github.com/harry0703/MoneyPrinterTurbo/pull/1955) fix(subtitle): keep an initial at the start of a line with the name after it (151.8k ★)
 <!--POPULAR_PRS:end-->
 
 **most interesting**
